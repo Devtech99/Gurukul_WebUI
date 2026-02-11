@@ -1,0 +1,22 @@
+{
+  "admission": [],
+  "career": [
+    {
+      "job": "Computer Instructor",
+      "name": "debadatta dash",
+      "email": "debadattadash219@gmail.com",
+      "phone": "06370913602",
+      "cvFileName": "Dev_Resume_16- Google Docs.pdf",
+      "submittedAt": "2025-07-11T07:29:38.430Z"
+    },
+    {
+      "job": "TGT Science",
+      "name": "Akhilesh Ray",
+      "email": "akhilesh85@gmail.com",
+      "phone": "9647859526",
+      "cvFileName": "Dev_Resume_15 - Google Docs (1).pdf",
+      "submittedAt": "2025-07-11T07:40:44.184Z"
+    }
+  ],
+  "contact": []
+}

@@ -1,26 +1,88 @@
-@import "tailwindcss";
-
+/* styles/globals.css */
+html {
+  scroll-behavior: smooth;
+}
+/* Font variables from next/font */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --font-body: var(--font-opensans);
+  --font-heading: var(--font-montserrat);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* Apply fonts globally */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
+
+/* Apply heading font */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading), sans-serif;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+/* Optional: Reset Bootstrap nav-link hover color */
+.nav-link {
+  color: #212529;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-link:hover {
+  color: #0056b3;
+}
+
+/* Optional: spacing for sections */
+section {
+  scroll-margin-top: 100px; /* Adjust based on header height */
+}
+section#hero {
+  padding-top: 120px!important; /* Ensure hero section is below fixed header */
+}
+/* Custom Slide-in Mobile Menu */
+.custom-menu {
+  position: fixed;
+  top: 0;
+  left: -280px;
+  width: 260px;
+  height: 100%;
+  background-color: white;
+  z-index: 1050;
+  box-shadow: 2px 0 10px rgba(0, 0, 0, 0.1);
+  overflow-y: auto;
+  transition: left 0.3s ease-in-out;
+}
+
+.custom-menu.open {
+  left: 0;
+}
+
+.custom-menu a {
+  display: block;
+  color: #333;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.custom-menu a:hover {
+  color: #0d6efd;
+}
+
+/* Smooth transition class */
+.transition-navbar {
+  transition: background-color 0.4s ease, box-shadow 0.4s ease;
+}
+/* Initial transparent navbar */
+.bg-transparent {
+  background-color: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(8px);
+}
+
+/* After scrolling */
+.bg-scrolled {
+  background-color: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
